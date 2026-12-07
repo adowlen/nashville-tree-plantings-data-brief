@@ -1,0 +1,20 @@
+{
+ "checks": {
+  "rows": true,
+  "top_by_season": true,
+  "sum_by_season": true,
+  "top_by_genus": true,
+  "sum_by_genus": true,
+  "top_by_program": true,
+  "sum_by_program": true,
+  "top_by_comm_plan_area": true,
+  "sum_by_comm_plan_area": true,
+  "dbh_known": true,
+  "dbh_median": true,
+  "human_scale": true
+ },
+ "pass": true,
+ "N": 76999,
+ "dbh_known": 76365,
+ "dbh_median": 1.0
+}

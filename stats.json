@@ -1,0 +1,2503 @@
+{
+ "dataset": "Root Nashville Tree Tracker, public viewer layer 0 (Root_Nashville_Tree_Tracker_Feature_Layer_Public_Viewer_(View_Only), ArcGIS FeatureServer layer 0), Metropolitan Government of Nashville and Davidson County / Root Nashville",
+ "snapshot_date": "2026-12-07",
+ "rows": 76999,
+ "server_count": 76999,
+ "unit": "one row = one recorded tree planting in the public tracker",
+ "basis": "Every share denominator is the full row count of the stated population. dbh_size 0, null, or negative is treated as unknown and excluded only from size statistics; size-known rows are counted at the point of use. Categories are used as recorded (corr_ fields where stated).",
+ "by_season": [
+  {
+   "value": "Season 6 (Oct 2023 - Sept 2024)",
+   "count": 16171,
+   "pct": 21.0
+  },
+  {
+   "value": "Season 7 (Oct 2024 - Sept 2025)",
+   "count": 13167,
+   "pct": 17.1
+  },
+  {
+   "value": "Season 8 (Oct 2025 - Sept 2026)",
+   "count": 11730,
+   "pct": 15.23
+  },
+  {
+   "value": "Season 3 (Oct 2020 - Sept 2021)",
+   "count": 9973,
+   "pct": 12.95
+  },
+  {
+   "value": "Season 1 (Oct 2018 - Sept 2019)",
+   "count": 7358,
+   "pct": 9.56
+  },
+  {
+   "value": "Season 5 (Oct 2022 - Sept 2023)",
+   "count": 7158,
+   "pct": 9.3
+  },
+  {
+   "value": "Season 4 (Oct 2021 - Sept 2022)",
+   "count": 5932,
+   "pct": 7.7
+  },
+  {
+   "value": "Season 2 (Oct 2019 - Sept 2020)",
+   "count": 5510,
+   "pct": 7.16
+  }
+ ],
+ "by_program": [
+  {
+   "value": "Cumberland River Compact",
+   "count": 35421,
+   "pct": 46.0
+  },
+  {
+   "value": "Metro Government of Nashville & Davidson Co.",
+   "count": 14195,
+   "pct": 18.44
+  },
+  {
+   "value": "Sustainable Developer",
+   "count": 4701,
+   "pct": 6.11
+  },
+  {
+   "value": "Metro Tree Bank",
+   "count": 4626,
+   "pct": 6.01
+  },
+  {
+   "value": "NTCC Tree Sale Participant",
+   "count": 3769,
+   "pct": 4.89
+  },
+  {
+   "value": "Nashville Tree Foundation",
+   "count": 3306,
+   "pct": 4.29
+  },
+  {
+   "value": "Nashville Tree Conservation Corps",
+   "count": 2879,
+   "pct": 3.74
+  },
+  {
+   "value": "Independent Planter",
+   "count": 1648,
+   "pct": 2.14
+  },
+  {
+   "value": "United States Department of Agriculture",
+   "count": 1345,
+   "pct": 1.75
+  },
+  {
+   "value": "TN ASLA",
+   "count": 688,
+   "pct": 0.89
+  },
+  {
+   "value": "Trevecca Urban Farm",
+   "count": 663,
+   "pct": 0.86
+  },
+  {
+   "value": "Nashville Electric Service",
+   "count": 446,
+   "pct": 0.58
+  },
+  {
+   "value": "Other/Misc.",
+   "count": 323,
+   "pct": 0.42
+  },
+  {
+   "value": "Nashville Tree Foundation -- CRC Grant",
+   "count": 321,
+   "pct": 0.42
+  },
+  {
+   "value": "TDOT (TN Dept of Transportation)",
+   "count": 280,
+   "pct": 0.36
+  },
+  {
+   "value": "State of Tennessee",
+   "count": 245,
+   "pct": 0.32
+  },
+  {
+   "value": "Root Nashville Gift-A-Tree",
+   "count": 212,
+   "pct": 0.28
+  },
+  {
+   "value": "Cumberland River Compact Small Grant",
+   "count": 197,
+   "pct": 0.26
+  },
+  {
+   "value": "Progress, Inc -- CRC Grant",
+   "count": 179,
+   "pct": 0.23
+  },
+  {
+   "value": "Cheekwood Estate & Gardens",
+   "count": 173,
+   "pct": 0.22
+  },
+  {
+   "value": "Historic Germantown Neighborhood Association -- CRC Grant",
+   "count": 157,
+   "pct": 0.2
+  },
+  {
+   "value": "(not recorded)",
+   "count": 151,
+   "pct": 0.2
+  },
+  {
+   "value": "U.S. Smokeless Tobacco Company",
+   "count": 113,
+   "pct": 0.15
+  },
+  {
+   "value": "Tennessee Environmental Council",
+   "count": 110,
+   "pct": 0.14
+  },
+  {
+   "value": "Belmont University",
+   "count": 110,
+   "pct": 0.14
+  },
+  {
+   "value": "Ascension Saint Thomas Hospital Midtown",
+   "count": 100,
+   "pct": 0.13
+  },
+  {
+   "value": "Hillsboro-West End Tree Sale Participant",
+   "count": 99,
+   "pct": 0.13
+  },
+  {
+   "value": "Vanderbilt University",
+   "count": 86,
+   "pct": 0.11
+  },
+  {
+   "value": "Green Interchange -- CRC Grant",
+   "count": 80,
+   "pct": 0.1
+  },
+  {
+   "value": "Richland West-End Neighborhood Association",
+   "count": 65,
+   "pct": 0.08
+  },
+  {
+   "value": "Nashville Zoo at Grassmere",
+   "count": 64,
+   "pct": 0.08
+  },
+  {
+   "value": "Friends of Warner Park (FOWP)",
+   "count": 62,
+   "pct": 0.08
+  },
+  {
+   "value": "Nissan",
+   "count": 61,
+   "pct": 0.08
+  },
+  {
+   "value": "MWS",
+   "count": 55,
+   "pct": 0.07
+  },
+  {
+   "value": "Metro Nashville Airport Authority",
+   "count": 32,
+   "pct": 0.04
+  },
+  {
+   "value": "Whitland Area Neighborhood Association (WANA)",
+   "count": 28,
+   "pct": 0.04
+  },
+  {
+   "value": "Trevecca Urban Farm -- CRC Grant",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "12 South Tree Conservation Corps",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Hands on Nashville",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Other",
+   "count": 1,
+   "pct": 0.0
+  }
+ ],
+ "by_corr_program": [
+  {
+   "value": "Cumberland River Compact",
+   "count": 35421,
+   "pct": 46.0
+  },
+  {
+   "value": "Metro Government of Nashville & Davidson Co.",
+   "count": 14265,
+   "pct": 18.53
+  },
+  {
+   "value": "Sustainable Developer",
+   "count": 4701,
+   "pct": 6.11
+  },
+  {
+   "value": "Metro Tree Bank",
+   "count": 4625,
+   "pct": 6.01
+  },
+  {
+   "value": "NTCC Tree Sale Participant",
+   "count": 3770,
+   "pct": 4.9
+  },
+  {
+   "value": "Nashville Tree Foundation",
+   "count": 3306,
+   "pct": 4.29
+  },
+  {
+   "value": "Nashville Tree Conservation Corps",
+   "count": 2878,
+   "pct": 3.74
+  },
+  {
+   "value": "Independent Planter",
+   "count": 1647,
+   "pct": 2.14
+  },
+  {
+   "value": "United States Department of Agriculture",
+   "count": 1345,
+   "pct": 1.75
+  },
+  {
+   "value": "TN ASLA",
+   "count": 688,
+   "pct": 0.89
+  },
+  {
+   "value": "Trevecca Urban Farm",
+   "count": 663,
+   "pct": 0.86
+  },
+  {
+   "value": "Nashville Electric Service",
+   "count": 446,
+   "pct": 0.58
+  },
+  {
+   "value": "Other/Misc.",
+   "count": 400,
+   "pct": 0.52
+  },
+  {
+   "value": "Cumberland River Compact Small Grant",
+   "count": 337,
+   "pct": 0.44
+  },
+  {
+   "value": "TDOT (TN Dept of Transportation)",
+   "count": 280,
+   "pct": 0.36
+  },
+  {
+   "value": "Nashville Tree Foundation -- CRC Grant",
+   "count": 253,
+   "pct": 0.33
+  },
+  {
+   "value": "State of Tennessee",
+   "count": 245,
+   "pct": 0.32
+  },
+  {
+   "value": "Root Nashville Gift-A-Tree",
+   "count": 212,
+   "pct": 0.28
+  },
+  {
+   "value": "Progress, Inc -- CRC Grant",
+   "count": 179,
+   "pct": 0.23
+  },
+  {
+   "value": "Cheekwood Estate & Gardens",
+   "count": 173,
+   "pct": 0.22
+  },
+  {
+   "value": "Historic Germantown Neighborhood Association -- CRC Grant",
+   "count": 157,
+   "pct": 0.2
+  },
+  {
+   "value": "U.S. Smokeless Tobacco Company",
+   "count": 113,
+   "pct": 0.15
+  },
+  {
+   "value": "Tennessee Environmental Council",
+   "count": 110,
+   "pct": 0.14
+  },
+  {
+   "value": "Belmont University",
+   "count": 110,
+   "pct": 0.14
+  },
+  {
+   "value": "Ascension Saint Thomas Hospital Midtown",
+   "count": 100,
+   "pct": 0.13
+  },
+  {
+   "value": "Hillsboro-West End Tree Sale Participant",
+   "count": 99,
+   "pct": 0.13
+  },
+  {
+   "value": "Vanderbilt University",
+   "count": 86,
+   "pct": 0.11
+  },
+  {
+   "value": "Green Interchange -- CRC Grant",
+   "count": 68,
+   "pct": 0.09
+  },
+  {
+   "value": "Richland West-End Neighborhood Association",
+   "count": 65,
+   "pct": 0.08
+  },
+  {
+   "value": "Nashville Zoo at Grassmere",
+   "count": 64,
+   "pct": 0.08
+  },
+  {
+   "value": "Friends of Warner Park (FOWP)",
+   "count": 62,
+   "pct": 0.08
+  },
+  {
+   "value": "Nissan",
+   "count": 61,
+   "pct": 0.08
+  },
+  {
+   "value": "Metro Nashville Airport Authority",
+   "count": 32,
+   "pct": 0.04
+  },
+  {
+   "value": "Whitland Area Neighborhood Association (WANA)",
+   "count": 28,
+   "pct": 0.04
+  },
+  {
+   "value": "Trevecca Urban Farm -- CRC Grant",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "12 South Tree Conservation Corps",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "(not recorded)",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Hands on Nashville",
+   "count": 1,
+   "pct": 0.0
+  }
+ ],
+ "by_genus": [
+  {
+   "value": "Quercus",
+   "count": 12115,
+   "pct": 15.73
+  },
+  {
+   "value": "Magnolia",
+   "count": 10548,
+   "pct": 13.7
+  },
+  {
+   "value": "Prunus",
+   "count": 5609,
+   "pct": 7.28
+  },
+  {
+   "value": "Acer",
+   "count": 5341,
+   "pct": 6.94
+  },
+  {
+   "value": "Malus",
+   "count": 4347,
+   "pct": 5.65
+  },
+  {
+   "value": "Liriodendron",
+   "count": 3927,
+   "pct": 5.1
+  },
+  {
+   "value": "Taxodium",
+   "count": 3633,
+   "pct": 4.72
+  },
+  {
+   "value": "Cercis",
+   "count": 3573,
+   "pct": 4.64
+  },
+  {
+   "value": "Amelanchier",
+   "count": 2780,
+   "pct": 3.61
+  },
+  {
+   "value": "Cornus",
+   "count": 2301,
+   "pct": 2.99
+  },
+  {
+   "value": "Nyssa",
+   "count": 2190,
+   "pct": 2.84
+  },
+  {
+   "value": "Juniperus",
+   "count": 1631,
+   "pct": 2.12
+  },
+  {
+   "value": "Gleditsia",
+   "count": 1583,
+   "pct": 2.06
+  },
+  {
+   "value": "Ulmus",
+   "count": 1539,
+   "pct": 2.0
+  },
+  {
+   "value": "Pinus",
+   "count": 1029,
+   "pct": 1.34
+  },
+  {
+   "value": "Platanus",
+   "count": 999,
+   "pct": 1.3
+  },
+  {
+   "value": "Ilex",
+   "count": 908,
+   "pct": 1.18
+  },
+  {
+   "value": "Thuja",
+   "count": 907,
+   "pct": 1.18
+  },
+  {
+   "value": "Liquidambar",
+   "count": 777,
+   "pct": 1.01
+  },
+  {
+   "value": "Betula",
+   "count": 769,
+   "pct": 1.0
+  },
+  {
+   "value": "Cladrastis",
+   "count": 701,
+   "pct": 0.91
+  },
+  {
+   "value": "Pistacia",
+   "count": 695,
+   "pct": 0.9
+  },
+  {
+   "value": "Ginkgo",
+   "count": 651,
+   "pct": 0.85
+  },
+  {
+   "value": "Carpinus",
+   "count": 651,
+   "pct": 0.85
+  },
+  {
+   "value": "Ostrya",
+   "count": 604,
+   "pct": 0.78
+  },
+  {
+   "value": "Syringa",
+   "count": 511,
+   "pct": 0.66
+  },
+  {
+   "value": "Diospyros",
+   "count": 504,
+   "pct": 0.65
+  },
+  {
+   "value": "Rosaceae",
+   "count": 482,
+   "pct": 0.63
+  },
+  {
+   "value": "Fagus",
+   "count": 458,
+   "pct": 0.59
+  },
+  {
+   "value": "Lagerstroemia",
+   "count": 444,
+   "pct": 0.58
+  },
+  {
+   "value": "Asimina",
+   "count": 400,
+   "pct": 0.52
+  },
+  {
+   "value": "Parrotia",
+   "count": 362,
+   "pct": 0.47
+  },
+  {
+   "value": "Crataegus",
+   "count": 339,
+   "pct": 0.44
+  },
+  {
+   "value": "Aesculus",
+   "count": 309,
+   "pct": 0.4
+  },
+  {
+   "value": "Zelkova",
+   "count": 307,
+   "pct": 0.4
+  },
+  {
+   "value": "Gymnocladus",
+   "count": 301,
+   "pct": 0.39
+  },
+  {
+   "value": "Tilia",
+   "count": 282,
+   "pct": 0.37
+  },
+  {
+   "value": "Chionanthus",
+   "count": 237,
+   "pct": 0.31
+  },
+  {
+   "value": "Maclura",
+   "count": 228,
+   "pct": 0.3
+  },
+  {
+   "value": "Cedrus",
+   "count": 184,
+   "pct": 0.24
+  },
+  {
+   "value": "Carya",
+   "count": 175,
+   "pct": 0.23
+  },
+  {
+   "value": "Rhus",
+   "count": 160,
+   "pct": 0.21
+  },
+  {
+   "value": "Pyrus",
+   "count": 158,
+   "pct": 0.21
+  },
+  {
+   "value": "Cotinus",
+   "count": 149,
+   "pct": 0.19
+  },
+  {
+   "value": "Morus",
+   "count": 144,
+   "pct": 0.19
+  },
+  {
+   "value": "Catalpa",
+   "count": 138,
+   "pct": 0.18
+  },
+  {
+   "value": "Metasequoia",
+   "count": 108,
+   "pct": 0.14
+  },
+  {
+   "value": "Picea",
+   "count": 102,
+   "pct": 0.13
+  },
+  {
+   "value": "Oxydendrum",
+   "count": 86,
+   "pct": 0.11
+  },
+  {
+   "value": "Robinia",
+   "count": 75,
+   "pct": 0.1
+  },
+  {
+   "value": "Halesia",
+   "count": 62,
+   "pct": 0.08
+  },
+  {
+   "value": "Cryptomeria",
+   "count": 61,
+   "pct": 0.08
+  },
+  {
+   "value": "Hamamelis",
+   "count": 51,
+   "pct": 0.07
+  },
+  {
+   "value": "Ficus",
+   "count": 51,
+   "pct": 0.07
+  },
+  {
+   "value": "Viburnum",
+   "count": 49,
+   "pct": 0.06
+  },
+  {
+   "value": "Salix",
+   "count": 49,
+   "pct": 0.06
+  },
+  {
+   "value": "Cupressus",
+   "count": 31,
+   "pct": 0.04
+  },
+  {
+   "value": "Corylus",
+   "count": 26,
+   "pct": 0.03
+  },
+  {
+   "value": "Sassafras",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Castanea",
+   "count": 19,
+   "pct": 0.02
+  },
+  {
+   "value": "Juglans",
+   "count": 17,
+   "pct": 0.02
+  },
+  {
+   "value": "Eucommia",
+   "count": 16,
+   "pct": 0.02
+  },
+  {
+   "value": "Rhamnus",
+   "count": 16,
+   "pct": 0.02
+  },
+  {
+   "value": "Styrax",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Tsuga",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Chamaecyparis",
+   "count": 10,
+   "pct": 0.01
+  },
+  {
+   "value": "Populus",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Sambucus",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Cercidiphyllum",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Stewartia",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Ziziphus",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Sorbus",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Ptelea",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Gordlinia",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Vitex",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Pseudotsuga",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Celtis",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Evodia",
+   "count": 1,
+   "pct": 0.0
+  }
+ ],
+ "by_species": [
+  {
+   "value": "Magnolia virginiana",
+   "count": 5569,
+   "pct": 7.23
+  },
+  {
+   "value": "Magnolia grandiflora",
+   "count": 4277,
+   "pct": 5.55
+  },
+  {
+   "value": "Malus spp.",
+   "count": 4087,
+   "pct": 5.31
+  },
+  {
+   "value": "Liriodendron tulipifera",
+   "count": 3927,
+   "pct": 5.1
+  },
+  {
+   "value": "Taxodium distichum",
+   "count": 3628,
+   "pct": 4.71
+  },
+  {
+   "value": "Cercis canadensis",
+   "count": 3555,
+   "pct": 4.62
+  },
+  {
+   "value": "Acer rubrum",
+   "count": 3312,
+   "pct": 4.3
+  },
+  {
+   "value": "Quercus shumardii",
+   "count": 2577,
+   "pct": 3.35
+  },
+  {
+   "value": "Prunus virginiana",
+   "count": 2249,
+   "pct": 2.92
+  },
+  {
+   "value": "Nyssa sylvatica",
+   "count": 2178,
+   "pct": 2.83
+  },
+  {
+   "value": "Prunus x yedoensis",
+   "count": 2101,
+   "pct": 2.73
+  },
+  {
+   "value": "Quercus lyrata",
+   "count": 1904,
+   "pct": 2.47
+  },
+  {
+   "value": "Gleditsia triacanthos",
+   "count": 1583,
+   "pct": 2.06
+  },
+  {
+   "value": "Juniperus virginiana",
+   "count": 1582,
+   "pct": 2.05
+  },
+  {
+   "value": "Quercus bicolor",
+   "count": 1459,
+   "pct": 1.89
+  },
+  {
+   "value": "Amelanchier canadensis",
+   "count": 1371,
+   "pct": 1.78
+  },
+  {
+   "value": "Amelanchier arborea",
+   "count": 1289,
+   "pct": 1.67
+  },
+  {
+   "value": "Quercus phellos",
+   "count": 1198,
+   "pct": 1.56
+  },
+  {
+   "value": "Quercus macrocarpa",
+   "count": 1165,
+   "pct": 1.51
+  },
+  {
+   "value": "Quercus rubra",
+   "count": 1138,
+   "pct": 1.48
+  },
+  {
+   "value": "Cornus florida",
+   "count": 1111,
+   "pct": 1.44
+  },
+  {
+   "value": "Quercus nuttallii",
+   "count": 1011,
+   "pct": 1.31
+  },
+  {
+   "value": "Ulmus americana",
+   "count": 986,
+   "pct": 1.28
+  },
+  {
+   "value": "Acer saccharum",
+   "count": 959,
+   "pct": 1.25
+  },
+  {
+   "value": "Cornus spp.",
+   "count": 830,
+   "pct": 1.08
+  },
+  {
+   "value": "Liquidambar styraciflua",
+   "count": 777,
+   "pct": 1.01
+  },
+  {
+   "value": "Platanus occidentalis",
+   "count": 770,
+   "pct": 1.0
+  },
+  {
+   "value": "Betula nigra",
+   "count": 768,
+   "pct": 1.0
+  },
+  {
+   "value": "Cladrastis kentukea",
+   "count": 701,
+   "pct": 0.91
+  },
+  {
+   "value": "Pistacia chinensis",
+   "count": 695,
+   "pct": 0.9
+  },
+  {
+   "value": "Quercus palustris",
+   "count": 656,
+   "pct": 0.85
+  },
+  {
+   "value": "Ginkgo biloba",
+   "count": 651,
+   "pct": 0.85
+  },
+  {
+   "value": "Ilex opaca",
+   "count": 628,
+   "pct": 0.82
+  },
+  {
+   "value": "Ostrya virginiana",
+   "count": 604,
+   "pct": 0.78
+  },
+  {
+   "value": "Prunus serrulata",
+   "count": 591,
+   "pct": 0.77
+  },
+  {
+   "value": "Thuja standishii x plicata",
+   "count": 528,
+   "pct": 0.69
+  },
+  {
+   "value": "Carpinus caroliniana",
+   "count": 522,
+   "pct": 0.68
+  },
+  {
+   "value": "Syringa reticulata",
+   "count": 502,
+   "pct": 0.65
+  },
+  {
+   "value": "Amelanchier x grandiflora",
+   "count": 485,
+   "pct": 0.63
+  },
+  {
+   "value": "Lagerstroemia indica",
+   "count": 444,
+   "pct": 0.58
+  },
+  {
+   "value": "Pinus strobus",
+   "count": 439,
+   "pct": 0.57
+  },
+  {
+   "value": "Fagus grandifolia",
+   "count": 436,
+   "pct": 0.57
+  },
+  {
+   "value": "Asimina triloba",
+   "count": 400,
+   "pct": 0.52
+  },
+  {
+   "value": "Ulmus parvifolia",
+   "count": 367,
+   "pct": 0.48
+  },
+  {
+   "value": "Thuja occidentalis",
+   "count": 364,
+   "pct": 0.47
+  },
+  {
+   "value": "Parrotia persica",
+   "count": 362,
+   "pct": 0.47
+  },
+  {
+   "value": "Acer buergerianum",
+   "count": 352,
+   "pct": 0.46
+  },
+  {
+   "value": "Cornus kousa",
+   "count": 343,
+   "pct": 0.45
+  },
+  {
+   "value": "Acer x freemanii",
+   "count": 342,
+   "pct": 0.44
+  },
+  {
+   "value": "Quercus alba",
+   "count": 322,
+   "pct": 0.42
+  },
+  {
+   "value": "Diospyros virginiana",
+   "count": 319,
+   "pct": 0.41
+  },
+  {
+   "value": "Zelkova serrata",
+   "count": 307,
+   "pct": 0.4
+  },
+  {
+   "value": "Gymnocladus dioicus",
+   "count": 301,
+   "pct": 0.39
+  },
+  {
+   "value": "Magnolia liliflora x stellate",
+   "count": 292,
+   "pct": 0.38
+  },
+  {
+   "value": "Magnolia stellata",
+   "count": 288,
+   "pct": 0.37
+  },
+  {
+   "value": "Pinus taeda",
+   "count": 277,
+   "pct": 0.36
+  },
+  {
+   "value": "Pinus virginiana",
+   "count": 275,
+   "pct": 0.36
+  },
+  {
+   "value": "Malus domestica",
+   "count": 260,
+   "pct": 0.34
+  },
+  {
+   "value": "Quercus muehlenbergii",
+   "count": 250,
+   "pct": 0.32
+  },
+  {
+   "value": "Platanus x acerifolia",
+   "count": 229,
+   "pct": 0.3
+  },
+  {
+   "value": "Maclura pomifera",
+   "count": 228,
+   "pct": 0.3
+  },
+  {
+   "value": "Ilex x 'Nellie R. Stevens'",
+   "count": 215,
+   "pct": 0.28
+  },
+  {
+   "value": "Acer palmatum",
+   "count": 205,
+   "pct": 0.27
+  },
+  {
+   "value": "Diospyros kaki",
+   "count": 185,
+   "pct": 0.24
+  },
+  {
+   "value": "Tilia americana",
+   "count": 177,
+   "pct": 0.23
+  },
+  {
+   "value": "Cedrus deodara",
+   "count": 175,
+   "pct": 0.23
+  },
+  {
+   "value": "Crataegus viridis",
+   "count": 165,
+   "pct": 0.21
+  },
+  {
+   "value": "Ulmus minor x parvifolia",
+   "count": 163,
+   "pct": 0.21
+  },
+  {
+   "value": "Aesculus x carnea",
+   "count": 152,
+   "pct": 0.2
+  },
+  {
+   "value": "Rhus typhina",
+   "count": 148,
+   "pct": 0.19
+  },
+  {
+   "value": "Cotinus obovatus",
+   "count": 147,
+   "pct": 0.19
+  },
+  {
+   "value": "Morus rubra",
+   "count": 144,
+   "pct": 0.19
+  },
+  {
+   "value": "Pyrus communis",
+   "count": 140,
+   "pct": 0.18
+  },
+  {
+   "value": "Prunus x incamp",
+   "count": 136,
+   "pct": 0.18
+  },
+  {
+   "value": "Carpinus betulus",
+   "count": 129,
+   "pct": 0.17
+  },
+  {
+   "value": "Quercus falcata",
+   "count": 126,
+   "pct": 0.16
+  },
+  {
+   "value": "Prunus persica",
+   "count": 125,
+   "pct": 0.16
+  },
+  {
+   "value": "Chionanthus retusus",
+   "count": 121,
+   "pct": 0.16
+  },
+  {
+   "value": "Amelanchier laevis",
+   "count": 117,
+   "pct": 0.15
+  },
+  {
+   "value": "Chionanthus virginicus",
+   "count": 116,
+   "pct": 0.15
+  },
+  {
+   "value": "Catalpa speciosa",
+   "count": 110,
+   "pct": 0.14
+  },
+  {
+   "value": "Metasequoia glyptostroboides",
+   "count": 108,
+   "pct": 0.14
+  },
+  {
+   "value": "Prunus domestica",
+   "count": 103,
+   "pct": 0.13
+  },
+  {
+   "value": "Crataegus crus-galli",
+   "count": 97,
+   "pct": 0.13
+  },
+  {
+   "value": "Carya illinoinensis",
+   "count": 94,
+   "pct": 0.12
+  },
+  {
+   "value": "Picea abies",
+   "count": 92,
+   "pct": 0.12
+  },
+  {
+   "value": "Prunus serotina",
+   "count": 90,
+   "pct": 0.12
+  },
+  {
+   "value": "Magnolia x soulangiana",
+   "count": 88,
+   "pct": 0.11
+  },
+  {
+   "value": "Oxydendrum arboreum",
+   "count": 86,
+   "pct": 0.11
+  },
+  {
+   "value": "Aesculus pavia",
+   "count": 82,
+   "pct": 0.11
+  },
+  {
+   "value": "Tilia cordata",
+   "count": 75,
+   "pct": 0.1
+  },
+  {
+   "value": "Robinia pseudoacacia",
+   "count": 75,
+   "pct": 0.1
+  },
+  {
+   "value": "Quercus coccinea",
+   "count": 74,
+   "pct": 0.1
+  },
+  {
+   "value": "Prunus americana",
+   "count": 73,
+   "pct": 0.09
+  },
+  {
+   "value": "Prunus pendula",
+   "count": 62,
+   "pct": 0.08
+  },
+  {
+   "value": "Ilex x attenuata",
+   "count": 62,
+   "pct": 0.08
+  },
+  {
+   "value": "Cryptomeria japonica",
+   "count": 61,
+   "pct": 0.08
+  },
+  {
+   "value": "Quercus nigra",
+   "count": 60,
+   "pct": 0.08
+  },
+  {
+   "value": "Crataegus phaenopyrum",
+   "count": 56,
+   "pct": 0.07
+  },
+  {
+   "value": "Acer ginnala",
+   "count": 52,
+   "pct": 0.07
+  },
+  {
+   "value": "Ficus carica",
+   "count": 51,
+   "pct": 0.07
+  },
+  {
+   "value": "Hamamelis virginiana",
+   "count": 51,
+   "pct": 0.07
+  },
+  {
+   "value": "Prunus salicina",
+   "count": 50,
+   "pct": 0.06
+  },
+  {
+   "value": "Aesculus glabra",
+   "count": 45,
+   "pct": 0.06
+  },
+  {
+   "value": "Juniperus chinensis",
+   "count": 44,
+   "pct": 0.06
+  },
+  {
+   "value": "Carya ovata",
+   "count": 38,
+   "pct": 0.05
+  },
+  {
+   "value": "Salix x sepulcralis",
+   "count": 37,
+   "pct": 0.05
+  },
+  {
+   "value": "Halesia carolina",
+   "count": 37,
+   "pct": 0.05
+  },
+  {
+   "value": "Viburnum prunifolium",
+   "count": 36,
+   "pct": 0.05
+  },
+  {
+   "value": "Tilia tomentosa",
+   "count": 30,
+   "pct": 0.04
+  },
+  {
+   "value": "Catalpa bignonioides",
+   "count": 28,
+   "pct": 0.04
+  },
+  {
+   "value": "Cupressocyparis x leylandii",
+   "count": 28,
+   "pct": 0.04
+  },
+  {
+   "value": "Quercus pagoda",
+   "count": 27,
+   "pct": 0.04
+  },
+  {
+   "value": "Quercus acutissima",
+   "count": 27,
+   "pct": 0.04
+  },
+  {
+   "value": "Corylus americana",
+   "count": 25,
+   "pct": 0.03
+  },
+  {
+   "value": "Quercus prinus",
+   "count": 25,
+   "pct": 0.03
+  },
+  {
+   "value": "Halesia diptera",
+   "count": 25,
+   "pct": 0.03
+  },
+  {
+   "value": "Acer truncatum x platanoides",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Fagus sylvatica",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Sassafras albidum",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Ulmus propinqua",
+   "count": 21,
+   "pct": 0.03
+  },
+  {
+   "value": "Pinus echinata",
+   "count": 21,
+   "pct": 0.03
+  },
+  {
+   "value": "Quercus velutina",
+   "count": 19,
+   "pct": 0.02
+  },
+  {
+   "value": "Acer truncatum",
+   "count": 19,
+   "pct": 0.02
+  },
+  {
+   "value": "Acer griseum",
+   "count": 19,
+   "pct": 0.02
+  },
+  {
+   "value": "Castanea dentata",
+   "count": 19,
+   "pct": 0.02
+  },
+  {
+   "value": "Cercis canadensis var. texensis",
+   "count": 18,
+   "pct": 0.02
+  },
+  {
+   "value": "Pyrus pyriflora",
+   "count": 18,
+   "pct": 0.02
+  },
+  {
+   "value": "Juglans nigra",
+   "count": 17,
+   "pct": 0.02
+  },
+  {
+   "value": "Acer x barbatum",
+   "count": 17,
+   "pct": 0.02
+  },
+  {
+   "value": "Rhamnus caroliniana",
+   "count": 16,
+   "pct": 0.02
+  },
+  {
+   "value": "Eucommia ulmoides",
+   "count": 16,
+   "pct": 0.02
+  },
+  {
+   "value": "Acer tataricum",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Aesculus parviflora",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Crataegus spp.",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Magnolia macrophylla",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Thuja plicata",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Aesculus flava",
+   "count": 15,
+   "pct": 0.02
+  },
+  {
+   "value": "Viburnum rufidulum",
+   "count": 13,
+   "pct": 0.02
+  },
+  {
+   "value": "Tsuga canadensis",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Rhus glabra",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Nyssa aquatica",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Carya laciniosa",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Prunus subhirtella",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "Quercus alba x robur",
+   "count": 11,
+   "pct": 0.01
+  },
+  {
+   "value": "Carya glabra",
+   "count": 11,
+   "pct": 0.01
+  },
+  {
+   "value": "Acer miyabei",
+   "count": 11,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus prinoides",
+   "count": 11,
+   "pct": 0.01
+  },
+  {
+   "value": "Styrax americanus",
+   "count": 10,
+   "pct": 0.01
+  },
+  {
+   "value": "Acer campestre",
+   "count": 10,
+   "pct": 0.01
+  },
+  {
+   "value": "Salix babylonica",
+   "count": 10,
+   "pct": 0.01
+  },
+  {
+   "value": "Populus deltoides",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus robur x bicolor",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus michauxii",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Cedrus atlantica",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Syringa pekinensis",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Sambucus nigra",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus stellata",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Cercidiphyllum japonicum",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus virginiana",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus robur",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Magnolia tripetala",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Cornus alternifolia",
+   "count": 7,
+   "pct": 0.01
+  },
+  {
+   "value": "Picea pungens",
+   "count": 7,
+   "pct": 0.01
+  },
+  {
+   "value": "Chamaecyparis obtusa",
+   "count": 7,
+   "pct": 0.01
+  },
+  {
+   "value": "Prunus caroliniana",
+   "count": 7,
+   "pct": 0.01
+  },
+  {
+   "value": "Carya ovalis",
+   "count": 7,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus imbricaria",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Magnolia acuminata",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Pinus nigra",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Crataegus laevigata",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Carya tomentosa",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Cornus amomum",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Taxodium ascendens",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Juniperus spp.",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Stewartia pseudocamellia",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Magnolia x brooklynensis",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Styrax japonicus",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Pinus thunbergii",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Quercus marilandica",
+   "count": 5,
+   "pct": 0.01
+  },
+  {
+   "value": "Cornus racemosa",
+   "count": 4,
+   "pct": 0.01
+  },
+  {
+   "value": "Prunus cerasus",
+   "count": 4,
+   "pct": 0.01
+  },
+  {
+   "value": "Pinus sylvestris",
+   "count": 4,
+   "pct": 0.01
+  },
+  {
+   "value": "Acer platanoides",
+   "count": 4,
+   "pct": 0.01
+  },
+  {
+   "value": "Carya cordiformis",
+   "count": 4,
+   "pct": 0.01
+  },
+  {
+   "value": "Picea glauca var. albertiana",
+   "count": 3,
+   "pct": 0.0
+  },
+  {
+   "value": "Cupressus arizonica",
+   "count": 3,
+   "pct": 0.0
+  },
+  {
+   "value": "Chamaecyparis pisifera",
+   "count": 3,
+   "pct": 0.0
+  },
+  {
+   "value": "Carya aquatica",
+   "count": 3,
+   "pct": 0.0
+  },
+  {
+   "value": "Prunus avium",
+   "count": 3,
+   "pct": 0.0
+  },
+  {
+   "value": "Sorbus americana",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Quercus x warei",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Cotinus coggygria",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Ziziphus jujuba",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Ilex decidua",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Pinus palustris",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Salix integra",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Corylus avellana",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Celtis occidentalis",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Salix nigra",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Prunus cerasifera",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Evodia danielli",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Pseudotsuga menziesii",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Ilex paraguariensis",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Vitex agnus-castus",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Ptelea trifoliata",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Ulmus davidiana",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Gordlinia x grandiflora",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Prunus mume",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Acer saccharinum",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Ulmus serotina",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Prunus augustifolia",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Acer negundo",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Cornus officianalis",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Betula lenta",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Pinus pungens",
+   "count": 1,
+   "pct": 0.0
+  }
+ ],
+ "by_family": [
+  {
+   "value": "Magnolia, Tulip Poplar",
+   "count": 14475,
+   "pct": 18.8
+  },
+  {
+   "value": "Beech, Oak, Chestnut",
+   "count": 12592,
+   "pct": 16.35
+  },
+  {
+   "value": "Apple, Hawthorn, Stonefruit Trees",
+   "count": 12063,
+   "pct": 15.67
+  },
+  {
+   "value": "Cypress, Juniper, Redwood",
+   "count": 6381,
+   "pct": 8.29
+  },
+  {
+   "value": "Mimosa, Redbud, Locust",
+   "count": 6233,
+   "pct": 8.09
+  },
+  {
+   "value": "Maple, Buckeye, Boxelder",
+   "count": 5650,
+   "pct": 7.34
+  },
+  {
+   "value": "Dogwood",
+   "count": 2301,
+   "pct": 2.99
+  },
+  {
+   "value": "Black Gum, Tupelo",
+   "count": 2190,
+   "pct": 2.84
+  },
+  {
+   "value": "Alder, Birch, Hornbeam, Hazelnut",
+   "count": 2050,
+   "pct": 2.66
+  },
+  {
+   "value": "Elm, Zelkova",
+   "count": 1846,
+   "pct": 2.4
+  },
+  {
+   "value": "Rosaceae",
+   "count": 1654,
+   "pct": 2.15
+  },
+  {
+   "value": "Spruce, Cedar, Pine, Fir, Hemlock",
+   "count": 1328,
+   "pct": 1.72
+  },
+  {
+   "value": "Sumac, Cashew, Pistachio",
+   "count": 1004,
+   "pct": 1.3
+  },
+  {
+   "value": "Sycamore, Plane Tree",
+   "count": 999,
+   "pct": 1.3
+  },
+  {
+   "value": "Holly",
+   "count": 908,
+   "pct": 1.18
+  },
+  {
+   "value": "Sweet Gum",
+   "count": 777,
+   "pct": 1.01
+  },
+  {
+   "value": "Lilac, Olive, Ash",
+   "count": 748,
+   "pct": 0.97
+  },
+  {
+   "value": "Ginkgo",
+   "count": 651,
+   "pct": 0.85
+  },
+  {
+   "value": "Persimmon",
+   "count": 504,
+   "pct": 0.65
+  },
+  {
+   "value": "Crape Myrtle",
+   "count": 444,
+   "pct": 0.58
+  },
+  {
+   "value": "Mulberry, Fig, Osage Orange",
+   "count": 423,
+   "pct": 0.55
+  },
+  {
+   "value": "Ironwood, Witch-hazel, Witch-alder",
+   "count": 413,
+   "pct": 0.54
+  },
+  {
+   "value": "Pawpaw",
+   "count": 400,
+   "pct": 0.52
+  },
+  {
+   "value": "Hibiscus, Basswood, Linden",
+   "count": 282,
+   "pct": 0.37
+  },
+  {
+   "value": "Hickory, Walnut, Pecan",
+   "count": 192,
+   "pct": 0.25
+  },
+  {
+   "value": "Trumpet Creeper, Catalpa",
+   "count": 138,
+   "pct": 0.18
+  },
+  {
+   "value": "Sourwood, Rhododendron, Mountain-Laurel",
+   "count": 86,
+   "pct": 0.11
+  },
+  {
+   "value": "Snowdrop, Snowbell",
+   "count": 77,
+   "pct": 0.1
+  },
+  {
+   "value": "Willow, Poplar, Cottonwood",
+   "count": 58,
+   "pct": 0.08
+  },
+  {
+   "value": "Elderberry",
+   "count": 58,
+   "pct": 0.08
+  },
+  {
+   "value": "Sassafras",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Buckthorn, Jujube",
+   "count": 18,
+   "pct": 0.02
+  },
+  {
+   "value": "Hardy Rubber Tree",
+   "count": 16,
+   "pct": 0.02
+  },
+  {
+   "value": "Carnation, Katsura",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Camellia, Tea",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Amur Cork, Citrus",
+   "count": 2,
+   "pct": 0.0
+  },
+  {
+   "value": "Chaste Tree, Beautyberry, Teak",
+   "count": 1,
+   "pct": 0.0
+  },
+  {
+   "value": "Hemp, Hops, Hackberry",
+   "count": 1,
+   "pct": 0.0
+  }
+ ],
+ "by_tree_type": [
+  {
+   "value": "Broad leaf",
+   "count": 69290,
+   "pct": 89.99
+  },
+  {
+   "value": "Needles",
+   "count": 7709,
+   "pct": 10.01
+  }
+ ],
+ "by_comm_plan_area": [
+  {
+   "value": "(not recorded)",
+   "count": 76789,
+   "pct": 99.73
+  },
+  {
+   "value": "Green Hills - Midtown",
+   "count": 53,
+   "pct": 0.07
+  },
+  {
+   "value": "East Nashville",
+   "count": 36,
+   "pct": 0.05
+  },
+  {
+   "value": "Madison",
+   "count": 30,
+   "pct": 0.04
+  },
+  {
+   "value": "North Nashville",
+   "count": 30,
+   "pct": 0.04
+  },
+  {
+   "value": "Donelson - Hermitage - Old Hickory",
+   "count": 22,
+   "pct": 0.03
+  },
+  {
+   "value": "Downtown",
+   "count": 12,
+   "pct": 0.02
+  },
+  {
+   "value": "West Nashville",
+   "count": 10,
+   "pct": 0.01
+  },
+  {
+   "value": "South Nashville",
+   "count": 8,
+   "pct": 0.01
+  },
+  {
+   "value": "Bellevue",
+   "count": 6,
+   "pct": 0.01
+  },
+  {
+   "value": "Southeast",
+   "count": 3,
+   "pct": 0.0
+  }
+ ],
+ "by_maturity_size": [
+  {
+   "value": "70",
+   "count": 12768,
+   "pct": 16.58
+  },
+  {
+   "value": "30",
+   "count": 11778,
+   "pct": 15.3
+  },
+  {
+   "value": "25",
+   "count": 8696,
+   "pct": 11.29
+  },
+  {
+   "value": "40",
+   "count": 7293,
+   "pct": 9.47
+  },
+  {
+   "value": "20",
+   "count": 7199,
+   "pct": 9.35
+  },
+  {
+   "value": "75",
+   "count": 6300,
+   "pct": 8.18
+  },
+  {
+   "value": "80",
+   "count": 4837,
+   "pct": 6.28
+  },
+  {
+   "value": "100",
+   "count": 4269,
+   "pct": 5.54
+  },
+  {
+   "value": "35",
+   "count": 3281,
+   "pct": 4.26
+  },
+  {
+   "value": "90",
+   "count": 2232,
+   "pct": 2.9
+  },
+  {
+   "value": "45",
+   "count": 2170,
+   "pct": 2.82
+  },
+  {
+   "value": "50",
+   "count": 1798,
+   "pct": 2.34
+  },
+  {
+   "value": "65",
+   "count": 1456,
+   "pct": 1.89
+  },
+  {
+   "value": "60",
+   "count": 1445,
+   "pct": 1.88
+  },
+  {
+   "value": "15",
+   "count": 700,
+   "pct": 0.91
+  },
+  {
+   "value": "55",
+   "count": 389,
+   "pct": 0.51
+  },
+  {
+   "value": "85",
+   "count": 323,
+   "pct": 0.42
+  },
+  {
+   "value": "130",
+   "count": 27,
+   "pct": 0.04
+  },
+  {
+   "value": "10",
+   "count": 26,
+   "pct": 0.03
+  },
+  {
+   "value": "12",
+   "count": 9,
+   "pct": 0.01
+  },
+  {
+   "value": "8",
+   "count": 3,
+   "pct": 0.0
+  }
+ ],
+ "dbh": {
+  "known_rows": 76365,
+  "unknown_rows": 634,
+  "unknown_pct": 0.82,
+  "median": 1.0,
+  "mean": 1.4528,
+  "min_positive": 1.0,
+  "max": 72.0,
+  "value_counts": [
+   {
+    "value": 1.0,
+    "count": 47384,
+    "pct_of_known": 62.05
+   },
+   {
+    "value": 1.25,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 1.5,
+    "count": 6,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 2.0,
+    "count": 26181,
+    "pct_of_known": 34.28
+   },
+   {
+    "value": 2.5,
+    "count": 4,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 3.0,
+    "count": 1748,
+    "pct_of_known": 2.29
+   },
+   {
+    "value": 4.0,
+    "count": 746,
+    "pct_of_known": 0.98
+   },
+   {
+    "value": 5.0,
+    "count": 115,
+    "pct_of_known": 0.15
+   },
+   {
+    "value": 6.0,
+    "count": 75,
+    "pct_of_known": 0.1
+   },
+   {
+    "value": 7.0,
+    "count": 11,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 8.0,
+    "count": 11,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 9.0,
+    "count": 6,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 10.0,
+    "count": 14,
+    "pct_of_known": 0.02
+   },
+   {
+    "value": 11.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 12.0,
+    "count": 5,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 13.0,
+    "count": 2,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 14.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 15.0,
+    "count": 3,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 16.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 17.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 18.0,
+    "count": 21,
+    "pct_of_known": 0.03
+   },
+   {
+    "value": 24.0,
+    "count": 9,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 25.0,
+    "count": 2,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 32.0,
+    "count": 3,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 35.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 36.0,
+    "count": 5,
+    "pct_of_known": 0.01
+   },
+   {
+    "value": 40.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 45.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 48.0,
+    "count": 3,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 50.0,
+    "count": 1,
+    "pct_of_known": 0.0
+   },
+   {
+    "value": 72.0,
+    "count": 2,
+    "pct_of_known": 0.0
+   }
+  ]
+ },
+ "geometry": {
+  "lat_nonnull": 76999,
+  "lon_nonnull": 76999
+ },
+ "season_counts_ordered": [
+  {
+   "value": "Season 1 (Oct 2018 - Sept 2019)",
+   "count": 7358,
+   "pct": 9.56
+  },
+  {
+   "value": "Season 2 (Oct 2019 - Sept 2020)",
+   "count": 5510,
+   "pct": 7.16
+  },
+  {
+   "value": "Season 3 (Oct 2020 - Sept 2021)",
+   "count": 9973,
+   "pct": 12.95
+  },
+  {
+   "value": "Season 4 (Oct 2021 - Sept 2022)",
+   "count": 5932,
+   "pct": 7.7
+  },
+  {
+   "value": "Season 5 (Oct 2022 - Sept 2023)",
+   "count": 7158,
+   "pct": 9.3
+  },
+  {
+   "value": "Season 6 (Oct 2023 - Sept 2024)",
+   "count": 16171,
+   "pct": 21.0
+  },
+  {
+   "value": "Season 7 (Oct 2024 - Sept 2025)",
+   "count": 13167,
+   "pct": 17.1
+  },
+  {
+   "value": "Season 8 (Oct 2025 - Sept 2026)",
+   "count": 11730,
+   "pct": 15.23
+  }
+ ],
+ "human_scale_derived": {
+  "total_per_day_over_8_seasons": 26.35,
+  "days": 2922,
+  "note": "76,999 records over the 2,922 days from Oct 1, 2018 to Sep 30, 2026 (derived)"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "server_count": 76999,
+ "pulled": 76999,
+ "source": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/ArcGIS/rest/services/Root_Nashville_Tree_Tracker_Feature_Layer_Public_Viewer_(View_Only)/FeatureServer/0",
+ "geometry_present": 76999,
+ "geometry_type": "esriGeometryPoint"
+}
